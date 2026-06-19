@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js"></script>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1 class="app-title">WeatherHub</h1>
+            <p class="app-subtitle">Check Weather Anywhere</p>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    class="search-input" 
+                    placeholder="Enter city or country name..."
+                    autocomplete="off"
+                >
+                <button id = "searchBtn" class="search-btn">
+                    <span>🔍</span> Search
+                </button>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Current Weather Card -->
+            <section class="weather-card">
+                <div class="weather-header">
+                    <div class="location-info">
+                        <h2 class="location-name">London, UK</h2>
+                        <p class="current-date">Today, June 19, 2026</p>
+                    </div>
+                    <div class="weather-icon-large">🌤️</div>
+                </div>
+
+                <div class="temperature-display">
+                    <span class="temperature">22</span>
+                    <span class="temperature-unit">°C</span>
+                    <span class="weather-condition">Partly Cloudy</span>
+                </div>
+
+                <p class="weather-description">
+                    Light clouds with moderate temperatures. Great weather for outdoor activities.
+                </p>
+
+                <!-- Weather Details Grid -->
+                <div class="weather-details-grid">
+                    <!-- Feels Like -->
+                    <div class="detail-item">
+                        <div class="detail-icon">🌡️</div>
+                        <div class="detail-content">
+                            <span class="detail-label">Feels Like</span>
+                            <span class="detail-value">20°C</span>
+                        </div>
+                    </div>
+
+                    <!-- Humidity -->
+                    <div class="detail-item">
+                        <div class="detail-icon">💧</div>
+                        <div class="detail-content">
+                            <span class="detail-label">Humidity</span>
+                            <span class="detail-value">65%</span>
+                        </div>
+                    </div>
+
+                    <!-- Wind Speed -->
+                    <div class="detail-item">
+                        <div class="detail-icon">💨</div>
+                        <div class="detail-content">
+                            <span class="detail-label">Wind Speed</span>
+                            <span class="detail-value">12 km/h</span>
+                        </div>
+                    </div>
+
+                    <!-- Pressure -->
+                    <div class="detail-item">
+                        <div class="detail-icon">🎐</div>
+                        <div class="detail-content">
+                            <span class="detail-label">Pressure</span>
+                            <span class="detail-value">1013 mb</span>
+                        </div>
+                    </div>
+
+                    <!-- UV Index -->
+                    <div class="detail-item">
+                        <div class="detail-icon">☀️</div>
+                        <div class="detail-content">
+                            <span class="detail-label">UV Index</span>
+                            <span class="detail-value">5</span>
+                        </div>
+                    </div>
+
+                    <!-- Visibility -->
+                    <div class="detail-item">
+                        <div class="detail-icon">👁️</div>
+                        <div class="detail-content">
+                            <span class="detail-label">Visibility</span>
+                            <span class="detail-value">10 km</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Additional Info Section -->
+            <section class="additional-info">
+                <!-- Sunrise/Sunset -->
+                <div class="info-card">
+                    <h3 class="card-title">🌅 Sunrise & Sunset</h3>
+                    <div class="info-content">
+                        <div class="info-row">
+                            <span class="info-label">Sunrise</span>
+                            <span class="info-value">5:45 AM</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Sunset</span>
+                            <span class="info-value">9:15 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Air Quality -->
+                <div class="info-card">
+                    <h3 class="card-title">💨 Air Quality</h3>
+                    <div class="info-content">
+                        <div class="info-row">
+                            <span class="info-label">AQI</span>
+                            <span class="info-value quality-good">Good</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Pollutant</span>
+                            <span class="info-value">PM2.5: 25 µg/m³</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dew Point -->
+                <div class="info-card">
+                    <h3 class="card-title">💧 Dew Point</h3>
+                    <div class="info-content">
+                        <div class="info-row">
+                            <span class="info-label">Temperature</span>
+                            <span class="info-value">14°C</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Comfort</span>
+                            <span class="info-value">Moderate</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7-Day Forecast Section -->
+            <section class="forecast-section">
+                <h3 class="forecast-title">7-Day Forecast</h3>
+                <div class="forecast-grid">
+                    <!-- Day 1 -->
+                    <div class="forecast-card">
+                        <span class="forecast-day">Monday</span>
+                        <div class="forecast-icon">🌤️</div>
+                        <div class="forecast-temps">
+                            <span class="forecast-high">26°</span>
+                            <span class="forecast-low">18°</span>
+                        </div>
+                    </div>
+
+                    <!-- Day 2 -->
+                    <div class="forecast-card">
+                        <span class="forecast-day">Tuesday</span>
+                        <div class="forecast-icon">☀️</div>
+                        <div class="forecast-temps">
+                            <span class="forecast-high">28°</span>
+                            <span class="forecast-low">20°</span>
+                        </div>
+                    </div>
+
+                    <!-- Day 3 -->
+                    <div class="forecast-card">
+                        <span class="forecast-day">Wednesday</span>
+                        <div class="forecast-icon">🌧️</div>
+                        <div class="forecast-temps">
+                            <span class="forecast-high">24°</span>
+                            <span class="forecast-low">17°</span>
+                        </div>
+                    </div>
+
+                    <!-- Day 4 -->
+                    <div class="forecast-card">
+                        <span class="forecast-day">Thursday</span>
+                        <div class="forecast-icon">⛈️</div>
+                        <div class="forecast-temps">
+                            <span class="forecast-high">22°</span>
+                            <span class="forecast-low">16°</span>
+                        </div>
+                    </div>
+
+                    <!-- Day 5 -->
+                    <div class="forecast-card">
+                        <span class="forecast-day">Friday</span>
+                        <div class="forecast-icon">🌦️</div>
+                        <div class="forecast-temps">
+                            <span class="forecast-high">23°</span>
+                            <span class="forecast-low">17°</span>
+                        </div>
+                    </div>
+
+                    <!-- Day 6 -->
+                    <div class="forecast-card">
+                        <span class="forecast-day">Saturday</span>
+                        <div class="forecast-icon">🌤️</div>
+                        <div class="forecast-temps">
+                            <span class="forecast-high">25°</span>
+                            <span class="forecast-low">19°</span>
+                        </div>
+                    </div>
+
+                    <!-- Day 7 -->
+                    <div class="forecast-card">
+                        <span class="forecast-day">Sunday</span>
+                        <div class="forecast-icon">☀️</div>
+                        <div class="forecast-temps">
+                            <span class="forecast-high">27°</span>
+                            <span class="forecast-low">21°</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 WeatherHub. All rights reserved. | Powered by WeatherAPI</p>
+        </footer>
+    </div>
+</body>
+</html>
